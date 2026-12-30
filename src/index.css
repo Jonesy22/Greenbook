@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-club-green: #144d33;
+  --color-club-green-dark: #0e3825;
+  --color-club-green-light: #e8efe9;
+  --color-club-brass: #a67c2e;
+  --color-club-brass-dark: #856121;
+  --color-club-brass-light: #f6f0e3;
+  --color-canvas: #ffffff;
+  --color-surface: #f8f9f7;
+  --color-surface-muted: #f0f2ee;
+  --color-hairline: #e2e6e1;
+  --color-ink: #132219;
+  --color-ink-muted: #4d5950;
+  --color-ink-subtle: #6e7a71;
+  --color-danger: #9e2a2b;
+  --color-danger-light: #f9ecec;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3, .font-display {
+    text-wrap: balance;
+  }
+
+  button, a, select, input, textarea {
+    font-family: inherit;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+/* Smooth hairline scrollbars for horizontal scorecard */
+.scorecard-scroll::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+.scorecard-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scorecard-scroll::-webkit-scrollbar-thumb {
+  background: #cfd5ce;
+  border-radius: 999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

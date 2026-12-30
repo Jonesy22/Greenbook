@@ -1,0 +1,6 @@
+{
+  "name": "Greenbook",
+  "description": "Classic clubhouse mobile golf scorecard for tracking strokes, adjusting GHIN handicaps per course, and playing 2v2 High/Low, Skins, and Nassau.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
